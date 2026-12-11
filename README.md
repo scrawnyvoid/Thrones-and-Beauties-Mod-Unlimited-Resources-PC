@@ -87,3 +87,4 @@ Community forum: https://ero-games.forumotion.com/f28-thrones-and-beauties-hack
 ## Keywords
 
 *thrones and beauties mod, thrones and beauties mod download, thrones and beauties unlocked, thrones and beauties full version, thrones and beauties mod menu, thrones and beauties mod pc, thrones and beauties mod steam, thrones and beauties hack, thrones and beauties unlimited gems, thrones and beauties all scene, thrones and beauties*
+ 
